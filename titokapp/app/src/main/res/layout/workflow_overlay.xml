@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/overlay_background"
+    android:padding="10dp"
+    android:elevation="6dp"
+    android:minWidth="180dp"
+    android:clickable="false"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:enabled="false"
+    >
+
+    <TextView
+        android:id="@+id/tv_workflow_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/workflow_running"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#66FFFFFF"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tv_current_action"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/preparing"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:drawablePadding="4dp"/>
+
+    <TextView
+        android:id="@+id/tv_action_details"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#E0E0E0"
+        android:textSize="10sp"
+        android:alpha="0.8"
+        android:layout_marginTop="2dp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:maxWidth="160dp"/>
+
+</LinearLayout> 

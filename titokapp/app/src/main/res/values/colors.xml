@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Professional Color Scheme -->
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#1D4ED8</color>
+    <color name="colorPrimaryLight">#3B82F6</color>
+    <color name="colorAccent">#059669</color>
+    
+    <!-- Background Colors -->
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorSurfaceVariant">#F5F5F5</color>
+    
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#111827</color>
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="colorTextTertiary">#9CA3AF</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="colorSuccess">#059669</color>
+    <color name="colorWarning">#D97706</color>
+    <color name="colorError">#DC2626</color>
+    <color name="colorInfo">#2563EB</color>
+    
+    <!-- Platform Colors -->
+    <color name="colorFacebook">#1877F2</color>
+    <color name="colorTikTok">#000000</color>
+    <color name="colorPlatformActive">#059669</color>
+    <color name="colorPlatformInactive">#6B7280</color>
+    
+    <!-- Button Colors -->
+    <color name="colorButtonPrimary">#2563EB</color>
+    <color name="colorButtonSecondary">#F3F4F6</color>
+    <color name="colorButtonSuccess">#059669</color>
+    <color name="colorButtonWarning">#D97706</color>
+    <color name="colorButtonError">#DC2626</color>
+    
+    <!-- Border Colors -->
+    <color name="colorBorder">#E5E7EB</color>
+    <color name="colorBorderFocus">#2563EB</color>
+    
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="colorCard">#FFFFFF</color>
+    <color name="colorButton">#2563EB</color>
+    <color name="colorButtonText">#FFFFFF</color>
+</resources> 

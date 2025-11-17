@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LionSoftware</string>
+    <string name="accessibility_service_label">Hệ thống hỗ trợ</string>
+    <string name="accessibility_service_description">Hệ thống hỗ trợ các thao tác và tương tác trên ứng dụng.</string>
+    <string name="enable_accessibility_service">Bật quyền truy cập</string>
+    <string name="accessibility_not_enabled">Chưa bật quyền</string>
+    <string name="accessibility_enabled">Đã bật quyền</string>
+    <string name="accessibility_enabled_not_connected">Đã bật nhưng chưa kết nối</string>
+    <string name="start_automation">Bắt đầu</string>
+    <string name="stop_automation">Dừng</string>
+    <string name="automation_running">Đang chạy</string>
+    <string name="automation_stopped">Đã dừng</string>
+    <string name="instructions_title">Hướng dẫn sử dụng</string>
+    <string name="instructions_text">1. Bật quyền truy cập cho ứng dụng\n2. Mở TikTok\n3. Nhấn Bắt đầu tự động\n4. Ứng dụng sẽ tự động lướt, thả tim video TikTok</string>
+    
+    <!-- Chuỗi mới cho shortcut actions -->
+    <string name="shortcut_actions_title">Các thao tác sẽ thực hiện</string>
+    <string name="cancel">Hủy</string>
+    <string name="start">Bắt đầu</string>
+    
+    <!-- Tên các hành động -->
+    <string name="action_like_name">Thả tim</string>
+    <string name="action_like_desc">Tự động thả tim các video với xác suất được cấu hình</string>
+    
+    <string name="action_follow_name">Theo dõi</string>
+    <string name="action_follow_desc">Tự động theo dõi các tài khoản với xác suất được cấu hình</string>
+    
+    <string name="action_favorite_name">Yêu thích</string>
+    <string name="action_favorite_desc">Tự động lưu video vào mục yêu thích với xác suất được cấu hình</string>
+    
+    <string name="action_repost_name">Chia sẻ lại</string>
+    <string name="action_repost_desc">Tự động chia sẻ video với xác suất được cấu hình</string>
+    
+    <string name="action_comment_name">Bình luận</string>
+    <string name="action_comment_desc">Tự động bình luận với các nội dung được cấu hình trước</string>
+    
+    <string name="shortcut_configuration">Cấu hình Shortcut</string>
+    
+    <!-- Chuỗi cho overlay workflow -->
+    <string name="workflow_running">ĐANG CHẠY TỰ ĐỘNG</string>
+    <string name="preparing">Đang chuẩn bị...</string>
+    <string name="action_watching">Đang xem video</string>
+    <string name="action_liking">Đang thả tim</string>
+    <string name="action_following">Đang theo dõi</string>
+    <string name="action_favoriting">Đang lưu vào yêu thích</string>
+    <string name="action_reposting">Đang chia sẻ lại</string>
+    <string name="action_commenting">Đang bình luận</string>
+    <string name="action_scrolling">Đang lướt sang video tiếp theo</string>
+    <string name="action_completed">Hoàn thành thao tác</string>
+    <string name="action_opening_tiktok">Đang mở TikTok</string>
+    <string name="error_workflow">Lỗi trong quá trình thực hiện</string>
+
+    <!-- Các chuỗi mới được thêm vào -->
+    <string name="accessibility_enabled_and_connected">Đã kết nối</string>
+    <string name="accessibility_enabled_connecting">Đang kết nối...</string>
+    <string name="accessibility_not_enabled_after_settings">Cần bật quyền trong Cài đặt</string>
+    <string name="accessibility_enabled_not_connected_retry">Chưa kết nối - thử lại</string>
+
+    <string name="action_opening">Mở video</string>
+    <string name="interacting_with_video">Đang tương tác video %1$d/%2$d</string>
+</resources>

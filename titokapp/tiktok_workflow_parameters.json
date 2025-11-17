@@ -1,0 +1,73 @@
+{
+  "FacebookNewsFeedWorkflow": {
+    "Config": {
+      "postsToProcess": 10,
+      "maxDurationMinutes": 15,
+      "likeRatePercent": 60,
+      "commentRatePercent": 30,
+      "shareRatePercent": 10,
+      "comments": [
+        "Hay quá!",
+        "Tuyệt vời!",
+        "Xịn sò 😍"
+      ],
+      "mode": "BY_POSTS"
+    }
+  },
+  "FacebookSpecificPostWorkflow": {
+    "Config": {
+      "postQuery": "https://www.facebook.com/permalink.php?story_fbid=123&id=456",
+      "doLike": true,
+      "doComment": true,
+      "doShare": true,
+      "comments": [
+        "Bài hay quá!",
+        "Ủng hộ bạn!",
+        "Nice post!"
+      ],
+      "randomize": true
+    }
+  },
+  "FacebookPostWorkflow": {
+    "Config": {
+      "type": "TEXT",
+      "content": "Chúc một ngày tốt lành!",
+      "url": null,
+      "imagePaths": null,
+      "videoPath": null
+    }
+  },
+  "FacebookGroupPostWorkflow": {
+    "Config": {
+      "groupQueries": [
+        "https://www.facebook.com/groups/123456789",
+        "https://www.facebook.com/groups/987654321"
+      ],
+      "content": "Xin chào các thành viên nhóm!",
+      "imagePaths": [
+        "https://example.com/pic1.png",
+        "/storage/emulated/0/Download/pic2.png"
+      ],
+      "videoPath": null
+    }
+  },
+  "FacebookGroupInteractionWorkflow": {
+    "Config": {
+      "groupUrls": [
+        "https://www.facebook.com/groups/123456789",
+        "https://www.facebook.com/groups/987654321"
+      ],
+      "postsToProcess": 10,
+      "maxDurationMinutes": 15,
+      "likeRatePercent": 60,
+      "commentRatePercent": 30,
+      "shareRatePercent": 10,
+      "comments": [
+        "Hay quá!",
+        "Tuyệt vời!",
+        "Xịn sò 😍"
+      ],
+      "mode": "BY_POSTS"
+    }
+  }
+}
